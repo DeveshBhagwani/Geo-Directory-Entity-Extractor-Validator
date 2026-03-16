@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env
+validation_errors.log

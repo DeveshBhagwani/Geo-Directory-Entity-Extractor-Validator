@@ -1,0 +1,37 @@
+[
+    {
+        "founder_names": [
+            "John Doe",
+            "Jane Smith"
+        ],
+        "year_founded": 2012,
+        "core_services": [
+            "warehouse robotics",
+            "logistics automation",
+            "supply chain analytics"
+        ]
+    },
+    {
+        "founder_names": [
+            "Michael Tan"
+        ],
+        "year_founded": 2018,
+        "core_services": [
+            "cloud data pipelines",
+            "AI analytics platforms",
+            "big data infrastructure"
+        ]
+    },
+    {
+        "founder_names": [
+            "Sarah Connor",
+            "Kyle Reese"
+        ],
+        "year_founded": 2015,
+        "core_services": [
+            "AI defense systems",
+            "robotics engineering",
+            "automation technologies"
+        ]
+    }
+]
